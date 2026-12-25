@@ -62,6 +62,10 @@
         {  "user": "memoshi",
             "hz": 480,
             "percent": 100
+        },
+        {  "user": "evilmaster",
+            "hz": 240,
+            "percent": 100
         }
     ]
 }
