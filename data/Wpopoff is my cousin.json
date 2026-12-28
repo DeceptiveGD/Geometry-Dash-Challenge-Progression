@@ -32,6 +32,11 @@
             "user": "Paradox",
             "hz": 240,
             "percent": 100
+        },
+        {
+            "user": "Cornpyn",
+            "hz": 540,
+            "percent": 100
         }
     ]
 }
