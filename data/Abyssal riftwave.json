@@ -32,6 +32,11 @@
             "user": "Quantum",
             "hz": 90,
             "percent": 100
+        },
+        {
+            "user": "Entershift",
+            "hz": 480,
+            "percent": 100
         }
     ]
 }
